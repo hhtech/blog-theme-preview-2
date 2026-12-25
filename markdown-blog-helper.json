@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "setup": "5de599ee75f60f10eb36efd27c6aff544dd38a91b01403da",
+  "owner": "hhtech",
+  "repo": "blog-theme-preview-2",
+  "siteKind": "project",
+  "template": "external",
+  "source": "soyaine/jekyll-theme-diary",
+  "sourceCommit": "fe7eb7e9c1e4d53b253038afc5a50c76e5373fe0",
+  "framework": "jekyll",
+  "articleRoute": "posts/{slug}.html"
+}

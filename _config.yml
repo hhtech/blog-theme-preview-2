@@ -1,0 +1,21 @@
+name: 我的 Markdown 博客
+permalink: :year/:month/:day/:title
+baseurl: /blog-theme-preview-2
+start: 2017
+now: 2019
+link:
+  email: yourname@gmail.com
+  github: yourname
+  twitter: yourname
+nav:
+  Home: /
+  Diary: /diary
+markdown: kramdown
+highlighter: rouge
+sass:
+  sass_dir: _sass
+  style: compressed
+plugins:
+  - jekyll-feed
+url: https://hhtech.github.io
+safe: true
